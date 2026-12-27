@@ -100,7 +100,7 @@ node --env-file=../.env index.js order "Saryarqa Grill" "Manty" 2
 ## Structure
 
 - `docs/a3/`: Assignment 3 report, ERD, CRD, screenshots
-- `docs/midterm/`: UML diagrams and the final CRD
+- `docs/midterm/`: Midterm report, slides, UML diagrams, final CRD, screenshots
 - `data/`: generator, generated JSON files, loading and checking scripts, `samples/` from Assignment 3
 - `schema/`: collections with validators, an example of a rejected insert
 - `queries/midterm/`: 12 queries
