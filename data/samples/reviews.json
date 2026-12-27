@@ -1,0 +1,6 @@
+{
+  "_id": {"$oid": "6944c5d8c2b4d5e6f7a80501"}, "orderId": {"$oid": "6944b2c0c2b4d5e6f7a80401"},
+  "restaurantId": {"$oid": "6943a1f0c2b4d5e6f7a80101"},
+  "customer": {"_id": {"$oid": "6943a1f0c2b4d5e6f7a80201"}, "name": "Aigerim S."}, "score": 5,
+  "text": "Hot food, the courier was on time.", "createdAt": {"$date": "2026-12-19T08:15:00Z"}
+}

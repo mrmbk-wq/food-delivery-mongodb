@@ -1,0 +1,24 @@
+{
+  "_id": {"$oid": "6944b2c0c2b4d5e6f7a80401"}, "number": "A-2026-718204", "status": "delivered",
+  "restaurant": {"_id": {"$oid": "6943a1f0c2b4d5e6f7a80101"}, "name": "Saryarqa Grill", "phone": "+7 7172 550 142"},
+  "customer": {"_id": {"$oid": "6943a1f0c2b4d5e6f7a80201"}, "name": "Aigerim Serikova", "phone": "+7 701 555 0123"},
+  "courier": {"_id": {"$oid": "6943a1f0c2b4d5e6f7a80301"}, "name": "Daniyar Omarov", "phone": "+7 702 555 0188"},
+  "deliveryAddress": {
+    "street": "Turan Ave", "building": "18", "flat": "45",
+    "location": {"type": "Point", "coordinates": [71.4019, 51.1247]}
+  },
+  "items": [
+    {"itemId": {"$oid": "6943a1f0c2b4d5e6f7a80a01"}, "name": "Beshbarmak with beef", "price": 3400, "qty": 2},
+    {"itemId": {"$oid": "6943a1f0c2b4d5e6f7a80a02"}, "name": "Samsa with lamb", "price": 750, "qty": 1}
+  ],
+  "deliveryFee": 700, "total": 8250, "paymentMethod": "card",
+  "statusHistory": [
+    {"status": "placed", "at": {"$date": "2026-12-18T13:42:00Z"}},
+    {"status": "confirmed", "at": {"$date": "2026-12-18T13:44:00Z"}},
+    {"status": "cooking", "at": {"$date": "2026-12-18T13:47:00Z"}},
+    {"status": "ready", "at": {"$date": "2026-12-18T14:05:00Z"}},
+    {"status": "picked_up", "at": {"$date": "2026-12-18T14:09:00Z"}},
+    {"status": "delivered", "at": {"$date": "2026-12-18T14:24:00Z"}}
+  ],
+  "createdAt": {"$date": "2026-12-18T13:42:00Z"}
+}

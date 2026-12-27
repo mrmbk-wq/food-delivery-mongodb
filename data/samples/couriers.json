@@ -1,0 +1,5 @@
+{
+  "_id": {"$oid": "6943a1f0c2b4d5e6f7a80301"}, "name": "Daniyar Omarov", "phone": "+7 702 555 0188",
+  "vehicle": "scooter", "status": "free", "location": {"type": "Point", "coordinates": [71.4087, 51.1231]},
+  "locationUpdatedAt": {"$date": "2026-12-18T14:24:50Z"}
+}

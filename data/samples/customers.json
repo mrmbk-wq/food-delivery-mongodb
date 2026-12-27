@@ -1,0 +1,15 @@
+{
+  "_id": {"$oid": "6943a1f0c2b4d5e6f7a80201"}, "name": "Aigerim Serikova", "phone": "+7 701 555 0123",
+  "email": "aigerim.s@example.com",
+  "addresses": [
+    {
+      "label": "home", "street": "Turan Ave", "building": "18", "flat": "45",
+      "location": {"type": "Point", "coordinates": [71.4019, 51.1247]}
+    },
+    {
+      "label": "work", "street": "Dostyk St", "building": "5", "flat": "210",
+      "location": {"type": "Point", "coordinates": [71.4302, 51.1289]}
+    }
+  ],
+  "createdAt": {"$date": "2026-08-03T10:20:00Z"}
+}

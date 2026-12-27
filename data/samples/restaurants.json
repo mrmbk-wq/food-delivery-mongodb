@@ -1,0 +1,21 @@
+{
+  "_id": {"$oid": "6943a1f0c2b4d5e6f7a80101"}, "name": "Saryarqa Grill", "phone": "+7 7172 550 142",
+  "address": "Kabanbay Batyr Ave 34, Astana", "location": {"type": "Point", "coordinates": [71.4128, 51.1206]},
+  "cuisines": ["kazakh", "grill"], "isOpen": true, "rating": {"avg": 4.6, "count": 540, "sum": 2484},
+  "menu": [
+    {
+      "itemId": {"$oid": "6943a1f0c2b4d5e6f7a80a01"}, "name": "Beshbarmak with beef", "category": "main",
+      "price": 3400, "isAvailable": true
+    },
+    {
+      "itemId": {"$oid": "6943a1f0c2b4d5e6f7a80a02"}, "name": "Samsa with lamb", "category": "bakery", "price": 750,
+      "isAvailable": true
+    }
+  ],
+  "recentReviews": [
+    {
+      "reviewId": {"$oid": "6944c5d8c2b4d5e6f7a80501"}, "customerName": "Aigerim S.", "score": 5,
+      "text": "Hot food, the courier was on time.", "createdAt": {"$date": "2026-12-19T08:15:00Z"}
+    }
+  ]
+}
