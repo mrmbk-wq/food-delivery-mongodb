@@ -5,7 +5,7 @@ Student: Samenkhan Meirambek, SE-2505. Topic 2, Food delivery platform.
 
 ## Structure
 
-- `docs/a3/`: Assignment 3 report, ERD and CRD (PNG, SVG and editable draw.io files), Step 5 queries
+- `docs/a3/`: Assignment 3 report, ERD and CRD (PNG, SVG and editable draw.io files), Step 5 queries, screenshots of the runs
 - `data/samples/`: one sample document per collection (Extended JSON)
 
 ## Try the Assignment 3 queries
