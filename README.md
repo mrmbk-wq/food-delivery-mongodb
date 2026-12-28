@@ -1,7 +1,7 @@
 # Food delivery platform: MongoDB project
 
 Semester project for Advanced Databases (NoSQL), RBDNoSQL 2217.
-Student: Samenkhan Meirambek, SE-2505. Topic 2, Food delivery platform.
+Students: Samenkhan Meirambek, Matzhan Arlan, SE-2505. Topic 2, Food delivery platform.
 
 ## What you need
 
